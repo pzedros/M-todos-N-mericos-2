@@ -1,4 +1,4 @@
-"""
+""""
 Métodos Numéricos para Dinâmica Estrutural
 Implementação de Euler, Runge-Kutta 2ª e 4ª Ordem
 
